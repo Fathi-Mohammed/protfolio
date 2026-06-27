@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fathi Mohammed — Front-End Developer</title>
+<meta name="description" content="Fathi Mohammed Abdel Salam — Front-End Developer building fast, scalable, pixel-perfect web experiences with React, Next.js & TypeScript." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="portfolio.css" />
+<script>
+  /* Engage entrance animations only when motion is welcome.
+     If JS is disabled or motion is reduced, content stays visible by default. */
+  try {
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("anim");
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pl-inner">
+    <div class="pl-initials"><span>F</span><span class="accent">M</span></div>
+    <div class="pl-bar"><i id="plBar"></i></div>
+    <div class="pl-count">
+      <span>Loading portfolio</span>
+      <span class="pct"><span id="plPct">0</span>%</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TEXTURE ============ -->
+<div class="aurora" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="brand" data-cursor><span class="bdot"></span>Fathi M.</a>
+  <div class="nav-links" id="navLinks">
+    <span class="nav-pill" id="navPill"></span>
+    <a href="#work" data-nav>Work</a>
+    <a href="#about" data-nav>About</a>
+    <a href="#stack" data-nav>Stack</a>
+    <a href="#experience" data-nav>Experience</a>
+    <a href="#contact" data-nav>Contact</a>
+  </div>
+  <div class="nav-cta">
+    <a class="btn resume mag" href="#contact" data-cursor><span class="btn-fill"></span><span class="dot"></span><span>Get in touch</span></a>
+    <a href="#hero" class="av" data-cursor aria-label="Top">FM</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="hero">
+  <div class="wrap">
+    <div class="hero-top reveal">
+      <span class="eyebrow">Front-End Developer</span>
+      <div class="hero-meta">
+        <span><b>Based in</b> Mansoura, EG</span>
+        <span><b>Status</b> Open to work</span>
+      </div>
+    </div>
+
+    <h1 id="heroName">
+      <span class="ln mask"><span>Fathi</span></span>
+      <span class="ln mask"><span class="accent">Mohammed</span></span>
+      <span class="ln mask"><span class="outline">Abdel Salam</span></span>
+    </h1>
+
+    <div class="hero-bottom">
+      <p class="hero-tag">
+        I build <b>fast, scalable, pixel-perfect</b> web experiences with
+        <b>React</b>, <b>Next.js</b> &amp; <b>TypeScript</b>.
+      </p>
+      <div class="hero-actions">
+        <div class="hero-ctas">
+          <a class="btn btn-primary mag" href="#work" data-cursor><span class="btn-fill"></span><span class="dot"></span><span>View Work</span></a>
+          <a class="btn btn-cv mag" href="Fathi-Mohammed-CV.pdf" download data-cursor><span class="btn-fill"></span><svg class="cv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg><span>Download Résumé</span></a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" data-cursor>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.34 9.34 0 0 1 2.5-.34c.85 0 1.71.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" data-cursor>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          </a>
+          <a href="mailto:fathymohammed2229@gmail.com" aria-label="Email" data-cursor>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 6.5L21 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue reveal" style="--d:900ms"><span>Scroll</span><span class="line"></span></div>
+</header>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title mask" data-reveal-mask><span>About</span></h2>
+      <span class="section-index reveal">/ 01 — Profile</span>
+    </div>
+    <div class="about-grid">
+      <p class="about-lead reveal">
+        <span class="dim">Results-driven front-end developer turning complex UI/UX into</span>
+        <span class="hl">pixel-perfect, production-ready</span> interfaces.
+      </p>
+      <div class="about-side reveal" style="--d:120ms">
+        <div class="about-portrait"><div class="ph"><span class="ph-label">portrait.jpg — drop image</span></div></div>
+        <p class="about-copy">
+          3+ years building high-performance, SEO-friendly web apps with React.js, Next.js
+          and TypeScript. I translate designs into responsive interfaces inside Agile teams,
+          with a constant eye on Core Web Vitals, accessibility and clean, maintainable code.
+        </p>
+      </div>
+    </div>
+
+    <div class="stats" id="stats">
+      <div class="stat reveal">
+        <div class="num"><span class="count" data-to="3">0</span><span class="suffix">+</span></div>
+        <div class="lbl">Years Experience</div>
+      </div>
+      <div class="stat reveal" style="--d:120ms">
+        <div class="num"><span class="count" data-to="13">0</span><span class="suffix">+</span></div>
+        <div class="lbl">Projects Shipped</div>
+      </div>
+      <div class="stat reveal" style="--d:240ms">
+        <div class="num"><span class="count" data-to="100">0</span><span class="suffix">%</span></div>
+        <div class="lbl">Design Fidelity</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECH STACK ============ -->
+<section class="stack" id="stack">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title mask" data-reveal-mask><span>Stack</span></h2>
+      <span class="section-index reveal">/ 02 — Tools &amp; tech</span>
+    </div>
+  </div>
+  <div class="marquee" id="marquee">
+    <div class="marquee-row" style="--dur:42s" data-row></div>
+    <div class="marquee-row rev" style="--dur:50s" data-row></div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="experience" id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title mask" data-reveal-mask><span>Experience</span></h2>
+      <span class="section-index reveal">/ 03 — Where I've worked</span>
+    </div>
+    <div class="timeline" id="timeline">
+      <span class="tl-progress" id="tlProgress"></span>
+
+      <article class="tl-item reveal">
+        <div class="tl-when">
+          <div class="tl-date">12/2024 — Present</div>
+          <div class="tl-where">Remote · Agile (Jira, GitLab)</div>
+        </div>
+        <div class="tl-main">
+          <h3 class="tl-role">React | Next Front-End Developer<br/><span class="tl-co">Business Building</span></h3>
+          <p class="tl-desc">
+            Built a full-stack invoice generation system with Express.js &amp; Puppeteer, handling
+            production debugging and end-to-end feature work. Collaborated in an Agile team using
+            Jira &amp; GitLab to ship reliably and iterate fast.
+          </p>
+          <div class="tl-tags"><span>React</span><span>Next.js</span><span>Express.js</span><span>Puppeteer</span><span>TypeScript</span></div>
+        </div>
+      </article>
+
+      <article class="tl-item reveal">
+        <div class="tl-when">
+          <div class="tl-date">05/2023 — 12/2024</div>
+          <div class="tl-where">Front-End · UI/UX</div>
+        </div>
+        <div class="tl-main">
+          <h3 class="tl-role">Front-End &amp; UI/UX Developer<br/><span class="tl-co">AlmasaderAlraqmia</span></h3>
+          <p class="tl-desc">
+            Delivered pixel-perfect responsive UIs at 100% Figma fidelity. Built reusable React
+            components and integrated REST APIs, owned UI logic &amp; animations, and partnered
+            with QA through to deployment.
+          </p>
+          <div class="tl-tags"><span>React</span><span>REST API</span><span>UI/UX</span><span>Animations</span><span>QA</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED PROJECTS ============ -->
+<section class="projects" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title mask" data-reveal-mask><span>Selected Work</span></h2>
+      <span class="section-index reveal">/ 04 — Featured projects</span>
+    </div>
+
+    <div class="featured" id="featured">
+      <article class="pcard wide reveal" data-tilt data-cursor>
+        <div class="pcard-arrow"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+        <div class="pcard-media"><div class="ph"><span class="ph-label">energy-elhadad.png</span></div></div>
+        <div class="pcard-body">
+          <div class="pcard-head">
+            <h3 class="pcard-title">Energy Elhadad</h3>
+            <span class="pcard-kind">Bilingual E-commerce</span>
+          </div>
+          <p class="pcard-desc">Bilingual (AR/EN) e-commerce for electrical products — smart categorization, a dynamic cart and a smooth, conversion-focused checkout.</p>
+          <div class="ptags"><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>Axios</span><span>React Query</span></div>
+        </div>
+      </article>
+
+      <article class="pcard big reveal" data-tilt data-cursor style="--d:80ms">
+        <div class="pcard-arrow"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+        <div class="pcard-media"><div class="ph"><span class="ph-label">booslah.png</span></div></div>
+        <div class="pcard-body">
+          <div class="pcard-head">
+            <h3 class="pcard-title">Booslah</h3>
+            <span class="pcard-kind">Marketplace</span>
+          </div>
+          <p class="pcard-desc">Mentorship marketplace connecting users with experts — multi-language, advanced filtering, a full booking system and SEO-optimized pages.</p>
+          <div class="ptags"><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>Next-Intl</span><span>React Query</span></div>
+        </div>
+      </article>
+
+      <article class="pcard big reveal" data-tilt data-cursor>
+        <div class="pcard-arrow"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+        <div class="pcard-media"><div class="ph"><span class="ph-label">hein.png</span></div></div>
+        <div class="pcard-body">
+          <div class="pcard-head">
+            <h3 class="pcard-title">Hein</h3>
+            <span class="pcard-kind">Classifieds</span>
+          </div>
+          <p class="pcard-desc">Classified ads platform with accounts, ad posting, real-time chat, wallet payments and premium subscription plans.</p>
+          <div class="ptags"><span>React</span><span>TypeScript</span><span>Pusher</span><span>Ant Design</span><span>React Query</span></div>
+        </div>
+      </article>
+
+      <article class="pcard big reveal" data-tilt data-cursor style="--d:80ms">
+        <div class="pcard-arrow"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+        <div class="pcard-media"><div class="ph"><span class="ph-label">alamal.png</span></div></div>
+        <div class="pcard-body">
+          <div class="pcard-head">
+            <h3 class="pcard-title">Alamal</h3>
+            <span class="pcard-kind">E-commerce</span>
+          </div>
+          <p class="pcard-desc">Ice-cream company storefront — product browsing, cart &amp; checkout, a job-applications flow and customer support.</p>
+          <div class="ptags"><span>React</span><span>TypeScript</span><span>Ant Design</span><span>Sass</span><span>Swiper</span></div>
+        </div>
+      </article>
+
+      <article class="pcard big reveal" data-tilt data-cursor>
+        <div class="pcard-arrow"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+        <div class="pcard-media"><div class="ph"><span class="ph-label">afrah-rooz.png</span></div></div>
+        <div class="pcard-body">
+          <div class="pcard-head">
+            <h3 class="pcard-title">Afrah Rooz</h3>
+            <span class="pcard-kind">Wedding Platform</span>
+          </div>
+          <p class="pcard-desc">Wedding platform with photo &amp; video galleries, an in-page music player, news feed and contact tools.</p>
+          <div class="ptags"><span>React</span><span>TypeScript</span><span>Ant Design</span><span>Sass</span></div>
+        </div>
+      </article>
+
+      <article class="pcard big reveal" data-tilt data-cursor style="--d:80ms">
+        <div class="pcard-arrow"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+        <div class="pcard-media"><div class="ph"><span class="ph-label">invoice-generator.png</span></div></div>
+        <div class="pcard-body">
+          <div class="pcard-head">
+            <h3 class="pcard-title">Invoice Generator</h3>
+            <span class="pcard-kind">Backend System</span>
+          </div>
+          <p class="pcard-desc">Backend service that renders HTML templates server-side into pixel-accurate PDF invoices, exposed through a clean API.</p>
+          <div class="ptags"><span>Express</span><span>Puppeteer</span><span>Node.js</span></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- compact list -->
+    <div class="plist" id="plist">
+      <div class="prow reveal" data-cursor><span class="pn">07</span><span class="pname">Qeimah</span><span class="pmeta">Real estate · React</span></div>
+      <div class="prow reveal" data-cursor><span class="pn">08</span><span class="pname">Discount Codes</span><span class="pmeta">Coupons · React</span></div>
+      <div class="prow reveal" data-cursor><span class="pn">09</span><span class="pname">Matajer Monafiss</span><span class="pmeta">Corporate trading · Next.js</span></div>
+      <div class="prow reveal" data-cursor><span class="pn">10</span><span class="pname">Rawad Alinjaz</span><span class="pmeta">Recruitment · React</span></div>
+      <div class="prow reveal" data-cursor><span class="pn">11</span><span class="pname">Iskan</span><span class="pmeta">Housing · React</span></div>
+      <div class="prow reveal" data-cursor><span class="pn">12</span><span class="pname">Alsaltanah</span><span class="pmeta">Commerce · React</span></div>
+      <div class="prow reveal" data-cursor><span class="pn">13</span><span class="pname">Jex</span><span class="pmeta">Web app · React</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="certs" id="certs">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title mask" data-reveal-mask><span>Certifications</span></h2>
+      <span class="section-index reveal">/ 05 — Always learning</span>
+    </div>
+    <div class="cert-grid">
+      <article class="cert reveal" data-cursor>
+        <div class="cert-top">
+          <span class="cert-year">2025</span>
+          <span class="cert-badge"><svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 11 3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span>
+        </div>
+        <h3 class="cert-name">Clean Code</h3>
+        <p class="cert-by">Academind — Maximilian Schwarzmüller</p>
+      </article>
+      <article class="cert reveal" data-cursor style="--d:100ms">
+        <div class="cert-top">
+          <span class="cert-year">2024</span>
+          <span class="cert-badge"><svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg></span>
+        </div>
+        <h3 class="cert-name">React – The Complete Guide<br/><small style="color:var(--text-faint);font-weight:400;font-size:0.7em">incl. Next.js, Redux</small></h3>
+        <p class="cert-by">Udemy</p>
+      </article>
+      <article class="cert reveal" data-cursor style="--d:200ms">
+        <div class="cert-top">
+          <span class="cert-year">2023</span>
+          <span class="cert-badge"><svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 9v6M8 15c0 1 .5 1.5 1.5 1.5S11 16 11 15M13.5 9h3M15 9v7.5"/></svg></span>
+        </div>
+        <h3 class="cert-name">The Complete JavaScript Course<br/><small style="color:var(--text-faint);font-weight:400;font-size:0.7em">Zero to Expert</small></h3>
+        <p class="cert-by">Udemy</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow contact-kicker reveal">Let's connect</span>
+    <h2 id="contactHead">
+      <span class="line mask" data-reveal-mask><span>Let's build</span></span>
+      <span class="line mask" data-reveal-mask><span class="accent">something great</span></span>
+      <span class="line mask" data-reveal-mask><span>together.</span></span>
+    </h2>
+    <a class="contact-mailbtn mag" href="mailto:fathymohammed2229@gmail.com" data-cursor>
+      <span class="arr"><svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      fathymohammed2229@gmail.com
+    </a>
+    <div class="contact-resume">
+      <a class="resume-link mag" href="Fathi-Mohammed-CV.pdf" download data-cursor>
+        <span class="rl-ic"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg></span>
+        <span>Download Résumé</span>
+        <span class="rl-meta">PDF · 1 page</span>
+      </a>
+    </div>
+
+    <div class="contact-info">
+      <div class="cinfo reveal">
+        <div class="k">Email</div>
+        <a class="v" href="mailto:fathymohammed2229@gmail.com" data-cursor>fathymohammed2229@gmail.com</a>
+      </div>
+      <div class="cinfo reveal" style="--d:80ms">
+        <div class="k">Phone</div>
+        <a class="v" href="tel:+201017440966" data-cursor>+20 101 744 0966</a>
+      </div>
+      <div class="cinfo reveal" style="--d:160ms">
+        <div class="k">Social</div>
+        <a class="v" href="https://linkedin.com/" target="_blank" rel="noopener" data-cursor>LinkedIn</a> ·
+        <a class="v" href="https://github.com/" target="_blank" rel="noopener" data-cursor>GitHub</a>
+      </div>
+      <div class="cinfo reveal" style="--d:240ms">
+        <div class="k">Location</div>
+        <span class="v">Mansoura, Egypt</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <span>© <span id="year"></span> Fathi Mohammed Abdel Salam</span>
+  <span>Front-End Developer — Mansoura, EG</span>
+  <a href="#hero" class="to-top" data-cursor data-nav-top>
+    <span class="tt-ic"><svg viewBox="0 0 24 24" width="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span>
+    Back to top
+  </a>
+</footer>
+
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="portfolio.js"></script>
+</body>
+</html>
